@@ -13,36 +13,24 @@ import { ContactForm } from "@/components/contact-form"
 
 const projects = [
   {
-    title: "Aurora Dashboard",
-    description: "A beautiful analytics dashboard with real-time data visualization, featuring custom charts and a stunning aurora-inspired design system.",
-    tags: ["Next.js", "TypeScript", "Tailwind", "Recharts"],
+    title: "TRX Central Finder",
+    description: "TRX Central Finder is a secure, full-stack transaction terminal that streamlines distributed data auditing through an aurora-inspired interface, integrating real-time visualization of success rates, advanced multi-node IP routing, and a robust security framework featuring granular user management and comprehensive audit trails.",
+    tags: ["PHP", "JavaScript", "Server-Side", "DataTables", "MSSQL"],
     link: "https://example.com",
-    github: "https://github.com",
+    github: "https://github.com/jeem12/TRX-Central-Finder",
   },
   {
-    title: "Nebula AI",
-    description: "An AI-powered content generation platform that uses advanced language models to create stunning marketing copy and creative content.",
-    tags: ["React", "OpenAI", "Node.js", "PostgreSQL"],
+    title: "Under Development",
+    description: "Building something amazing! Stay tuned for a cutting-edge project that will revolutionize the way you experience technology. Exciting updates coming soon!",
+    tags: ["Please Wait", "While", "I", "Build", "This"],
     link: "https://example.com",
     github: "https://github.com",
-  },
-  {
-    title: "Stellar Commerce",
-    description: "A modern e-commerce platform built for performance and scalability, featuring a beautiful storefront and seamless checkout experience.",
-    tags: ["Next.js", "Stripe", "Prisma", "Vercel"],
-    link: "https://example.com",
-  },
-  {
-    title: "Cosmos Connect",
-    description: "A real-time collaboration platform for remote teams, featuring video calls, shared workspaces, and intelligent task management.",
-    tags: ["React", "WebRTC", "Socket.io", "Redis"],
-    github: "https://github.com",
-  },
+  }
 ]
 
 const skills = [
-  "JavaScript", "TypeScript", "React", "Next.js", "Node.js",
-  "Python", "PostgreSQL", "MongoDB", "GraphQL", "REST APIs",
+  "JavaScript", "Node.js", "Hardware Integration", "Python", "Next.js", "Express.js",
+  "Bootstrap", "HTML", "CSS", "PHP",
   "Tailwind CSS", "Framer Motion", "Git", "Docker", "AWS",
   "Figma", "UI/UX Design", "Agile", "Testing",
 ]

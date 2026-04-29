@@ -2,13 +2,12 @@
 
 import { useState } from "react"
 import { motion } from "framer-motion"
-import { Send, Mail, Github, Linkedin, Twitter } from "lucide-react"
+import { Send, Mail, Github, Linkedin, } from "lucide-react"
 
 const socialLinks = [
-  { icon: Github, href: "https://github.com", label: "GitHub" },
-  { icon: Linkedin, href: "https://linkedin.com", label: "LinkedIn" },
-  { icon: Twitter, href: "https://twitter.com", label: "Twitter" },
-  { icon: Mail, href: "mailto:hello@example.com", label: "Email" },
+  { icon: Github, href: "https://github.com/jeem12", label: "GitHub" },
+  { icon: Linkedin, href: "https://www.linkedin.com/in/johnmarkescobar/", label: "LinkedIn" },
+  { icon: Mail, href: "mailto:johnmarkescobar0912@gmail.com", label: "Email" },
 ]
 
 export function ContactForm() {
