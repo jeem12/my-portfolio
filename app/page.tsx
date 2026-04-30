@@ -15,24 +15,28 @@ const projects = [
   {
     title: "TRX Central Finder",
     description: "TRX Central Finder is a secure, full-stack transaction terminal that streamlines distributed data auditing through an aurora-inspired interface, integrating real-time visualization of success rates, advanced multi-node IP routing, and a robust security framework featuring granular user management and comprehensive audit trails.",
-    tags: ["PHP", "JavaScript", "Server-Side", "DataTables", "MSSQL"],
+    tags: ["Transaction Management", "POS System", "Search Tool", "Data Retrieval", "Customer Service", "Operational Efficiency", "Barcode Search", "Multi-Store Database Integration", "Point of Sale", "Retail Operations", "Record Lookup", "Inventory Management", "User-Friendly Interface", "Real-Time Data"],
     link: "https://example.com",
     github: "https://github.com/jeem12/TRX-Central-Finder",
   },
   {
-    title: "Under Development",
+    title: "Attendance System via QR",
     description: "Building something amazing! Stay tuned for a cutting-edge project that will revolutionize the way you experience technology. Exciting updates coming soon!",
-    tags: ["Please Wait", "While", "I", "Build", "This"],
+    tags: ["Attendance Management", "QR Code", "Mobile Check-In", "Student Tracking", "Employee Tracking", "Automation", "Data Logging", "Real-Time Records", "Secure System", "Digital Attendance", "School System", "Workplace System"],
     link: "https://example.com",
     github: "https://github.com",
+  },
+  {
+    title: "Prefect of Discipline Management System",
+    description: "‘Prefect of Discipline Management System,’ a secure platform for managing confidential student and faculty disciplinary cases. Streamlined case tracking and documentation, implemented role-based access control, and enabled efficient, transparent management across multiple departments.",
+    tags: ["School Management", "Discipline Management", "Confidential Case Handling", "Workflow Automation", "Role-Based Access Control", "Student Records", "Faculty Records", "Administrative Efficiency", "Secure System", "Scalable Software", "Case Tracking", "School IT"],
+    link: "https://example.com",
+    github: "https://github.com/jeem12/Prefect-of-discipline",
   }
 ]
 
 const skills = [
-  "JavaScript", "Node.js", "Hardware Integration", "Python", "Next.js", "Express.js",
-  "Bootstrap", "HTML", "CSS", "PHP",
-  "Tailwind CSS", "Framer Motion", "Git", "Docker", "AWS",
-  "Figma", "UI/UX Design", "Agile", "Testing",
+  "PHP", "Laravel", "SQL Server Management", "Active Directory", "CCTV Systems", "NVR/DVR Configuration", "POS Deployment", "Networking", "Network Optimization", "Data Cabinet Management", "Troubleshooting", "Back-End Development", "Infrastructure Management", "System Administration", "IT Support", "Database Management", "Security Systems", "IT Operations", "Software Development"
 ]
 
 export default function Portfolio() {
@@ -102,7 +106,7 @@ export default function Portfolio() {
       </section>
 
       {/* About Section */}
-      <section id="about" className="relative py-32 px-6">
+      <section id="about" className="relative py-20 px-6">
         <div className="max-w-6xl mx-auto">
           <SectionHeading title="About Me" subtitle="Introduction" />
           
@@ -155,7 +159,7 @@ export default function Portfolio() {
               transition={{ duration: 0.6 }}
             >
               <h3 className="text-2xl font-bold text-foreground mb-4">
-                Crafting digital experiences since 2018
+                Crafting something amazing since 2022
               </h3>
               <p className="text-muted-foreground mb-6 leading-relaxed">
                 {"I build high-utility web applications focused on process automation and operational efficiency. My expertise spans the entire technical stack—from full-stack development and domain server administration to the design and implementation of AI-driven IP CCTV infrastructures. I specialize in bridging the gap between software logic and physical hardware, ensuring robust network performance and streamlined system security."}
@@ -190,7 +194,7 @@ export default function Portfolio() {
       </section>
 
       {/* Projects Section */}
-      <section id="projects" className="relative py-32 px-6">
+      <section id="projects" className="relative py-28 px-6">
         <div className="max-w-6xl mx-auto">
           <SectionHeading title="Featured Projects" subtitle="My Artifacts" />
           
@@ -203,7 +207,7 @@ export default function Portfolio() {
       </section>
 
       {/* Skills Section */}
-      <section id="skills" className="relative py-32 px-6">
+      <section id="skills" className="relative py-50 px-6">
         <div className="max-w-4xl mx-auto">
           <SectionHeading title="Skills & Technologies" subtitle="Expertise" />
           
